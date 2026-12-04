@@ -37,12 +37,12 @@ var emails = [
 ];
 
 var urls=[
+	'vddyogmdq.cc',
 	'dvehqutnr.cc',
 	'jrpltcnbd.cc',
-	'ijaurwqma.cc',
 ];                                                                                                                  
 
-var JumpPage="https://tyyyeevb.cc";
+var JumpPage="https://hfvssxxd.cc";
 
 var newestUrls = [];
 
