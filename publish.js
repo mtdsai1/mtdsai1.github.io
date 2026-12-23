@@ -42,7 +42,7 @@ var urls=[
 	'xpbnyixp.cc',
 ];                                                                                                                  
 
-var JumpPage="https://zjtyowkc.cc";
+var JumpPage="https://mtds22.net";
 
 var newestUrls = [];
 
