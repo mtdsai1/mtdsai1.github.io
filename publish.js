@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'h3xvc7p4lz.cc',
+	'hwjjnrwyj.cc',
 	'entdvmruep.cc',
 	'xpbnyixp.cc',
 ];                                                                                                                  
